@@ -24,8 +24,8 @@ Python-Personal-Introduction/
 
 1. **Clone the repository:**
    ```bash
-git clone https://github.com/parthbisht08/Python-Personal-Introduction.git   
-cd Python-Personal-Introduction
+    git clone https://github.com/parthbisht08/Python-Personal-Introduction.git   
+   cd Python-Personal-Introduction
    ```
 
 2. **Run the script:**
